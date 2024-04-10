@@ -1,4 +1,4 @@
-[Work in progress] Below is a list of all items added by Artifacts and where they can be found, ordered by slot. In addition to the listed locations, all items can drop from mimics as well. All items can be made cosmetic-only using game rules, and most items can be tweaked in other ways as well. For more information, see [[Game Rules]].
+Below is a list of all items added by Artifacts and where they can be found, ordered by slot. In addition to the listed locations, all items can drop from mimics as well. All items can be made cosmetic-only using game rules, and most items can be tweaked in other ways as well. For more information, see [[Game Rules]].
 
 To place artifacts on armor stands, like shown in the pictures, see Curious Armor Stands: ([Modrinth](https://modrinth.com/mod/curious-armor-stands) | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/curious-armor-stands))
 
@@ -7,10 +7,14 @@ To place artifacts on armor stands, like shown in the pictures, see Curious Armo
 A food item that does not get consumed when you eat it, with a 15 second cooldown. Drops from cows killed by players with a 1/500 drop rate, not affected by Looting. Can rarely also be found in bastion stables and village butchers.
 ### Umbrella
 Acts as a shield without durability, and slows your fall when held. Can be found in buried treasure chests, desert pyramids and village tanneries.
-### Whoopee Cushion
+### Whoopee Cushion 
+
 Occasionally plays a fart noise when worn. Equipable in any slot. Can be found in desert pyramids, village tanneries and the spawn bonus chest.
 
 ## Head
+
+![](https://github.com/ochotonida/artifacts/assets/37985539/b9f46915-2e5d-42ba-82eb-56397f484a61)
+
 ### Night Vision Goggles
 Grants night vision when worn. Can be found in abandoned mineshafts, shipwrecks and ruined portals.
 ### Plastic Drinking Hat, Novelty Drinking Hat
@@ -23,6 +27,9 @@ Applies an extra level of looting to killed entities. Can be found in pillager o
 Decreases trading prices with villagers. Can be found in villages.
 
 ## Necklace
+
+![](https://github.com/ochotonida/artifacts/assets/37985539/3c86bd3b-445c-40b3-8792-4d83647c2cac)
+
 ### Charm of Sinking
 Allows the player to move freely in fluids. Can be found in desert pyramids, shipwrecks and village temples.
 ### Cross Necklace
@@ -41,6 +48,9 @@ Has a chance to strike attacking entities with lightning. Can be found in desert
 Has a chance to damage attacking entities. Can be found in desert pyramids and ruined portals.
 
 ## Belt
+
+![](https://github.com/ochotonida/artifacts/assets/37985539/580609d7-668f-4917-a0cb-00a48860e949)
+
 ### Antidote Vessel
 Greatly reduces the duration of negative status effects. Can be found in strongholds, bastion treasure chests and village temples.
 ### Cloud in a Bottle
@@ -55,6 +65,9 @@ Applies a 30 second fire resistance effect to the player after taking fire damag
 Attracts nearby items. Can be found in desert pyramids, ruined portals and shipwrecks.
 
 ## Hands
+
+![](https://github.com/ochotonida/artifacts/assets/37985539/d660ac25-dbe7-4cc4-99a7-b10dfa34148b)
+
 ### Digging Claws
 Increases the players mining speed, and increases the players base mining level to stone. Can be found in abandoned mineshafts, buried treasure chests and village toolsmiths.
 ### Feral Claws
@@ -71,6 +84,9 @@ The player's attacks deal 4 additional damage. Can be found in pillager outposts
 The player is healed 20% of the damage dealt by melee attacks. Can be found in abandoned mineshafts, desert pyramids and village armorers.
 
 ## Feet
+
+![](https://github.com/ochotonida/artifacts/assets/37985539/1aa7ab4c-83e3-4922-92e8-1296174fce04)
+
 ### Aqua-Dashers
 Allows the player to sprint on water and lava. Can be found in abandoned mineshafts, buried treasure chests and strongholds.
 ### Bunny Hoppers
