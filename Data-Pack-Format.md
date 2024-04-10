@@ -21,7 +21,7 @@ This page lists the data pack object types/serializers that are added by Artifac
 
   Used to prevent too many campsites from spawning in large, open caves.
 
-### Loot Conditions
+## Loot Conditions
 
 - `artifacts:configurable_random_chance`
   - `default_probability`: the probability that this loot condition succeeds when `artifactRarity` is set to 1.
@@ -34,7 +34,7 @@ This page lists the data pack object types/serializers that are added by Artifac
 
   Succeeds if a randomly generated number between 0 and 1 is smaller than the `everlastingBeefChance` value set in the config.
 
-### Loot Modifiers (Forge/NeoForge Only)
+## Loot Modifiers (Forge/NeoForge Only)
 - `artifacts:roll_loot_table`
   - `lootTable`: the loot table that loot is generated from.
   
