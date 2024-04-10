@@ -1,5 +1,16 @@
 This page lists the data pack object types/serializers that are added by Artifacts. Unless you want to know something specific about the data pack that comes with the mod, you probably don't need these.
 
+## Tags
+#### Items
+- `artifacts:mineable/digging_claws`: Blocks that the digging claws can harvest, if they have the correct tool tier. Contains `#mineable/pickaxe`, `#mineable/axe`, `#mineable/shovel` and `#mineable/hoe` by default
+- `artifacts:campsite_chests`: Chests that can generate inside campsite when the `useModdedChests` config option is turned on. Includes the vanilla chest and wooden chests from Quark
+#### Blocks
+- `artifacts:artifacts`: Contains all artifacts. Used in the Amateur Archaeologist advancement
+#### Entity Types
+- `artifacts:creepers`: Entities that avoid players wearing the Kitty Slippers. Includes creepers from creeper overhaul by default
+#### Mob Effects
+- `artifacts:antidote_vessel_cancellable`: The mob effects that can are affected by the Antidote Vessel
+
 ## Features
 
 - `artifacts:campsite`
