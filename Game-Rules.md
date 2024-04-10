@@ -1,4 +1,4 @@
-As of the latest version, Artifacts has the following game rules:
+Artifacts provides several game rules, which can be used to change the effects of items or make them cosmetic-only. As of the latest version, Artifacts has the following game rules:
 
 | Item | Game Rule Name | Default Value | Description |
 |------|-----------|---------------|-------------|
