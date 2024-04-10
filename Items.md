@@ -1,0 +1,85 @@
+[Work in progress] Below is a list of all items added by Artifacts and where they can be found, ordered by slot. In addition to the listed locations, all items can drop from mimics as well. All items can be made cosmetic-only using game rules, and most items can be tweaked in other ways as well. For more information, see [[Game Rules]].
+
+To place artifacts on armor stands, like shown in the pictures, see Curious Armor Stands: ([Modrinth](https://modrinth.com/mod/curious-armor-stands) | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/curious-armor-stands))
+
+## Miscellaneous
+### Everlasting Beef, Eternal Steak
+A food item that does not get consumed when you eat it, with a 15 second cooldown. Drops from cows killed by players with a 1/500 drop rate, not affected by Looting. Can rarely also be found in bastion stables and village butchers.
+### Umbrella
+Acts as a shield without durability, and slows your fall when held. Can be found in buried treasure chests, desert pyramids and village tanneries.
+### Whoopee Cushion
+Occasionally plays a fart noise when worn. Equipable in any slot. Can be found in desert pyramids, village tanneries and the spawn bonus chest.
+
+## Head
+### Night Vision Goggles
+Grants night vision when worn. Can be found in abandoned mineshafts, shipwrecks and ruined portals.
+### Plastic Drinking Hat, Novelty Drinking Hat
+Reduces the time it takes to drink drinkable items by 70%, and reduces the time it takes to eat items by 40%. Can be found in abandoned mineshafts, buried treasure chests and nether fortresses.
+### Snorkel
+Gives the player a 15 second water breathing effect. Can be found in buried treasure chests, shipwrecks and large underwater ruins.
+### Superstitious Hat
+Applies an extra level of looting to killed entities. Can be found in pillager outposts, strongholds, large underwater ruins and abandoned mineshafts.
+### Villager Hat
+Decreases trading prices with villagers. Can be found in villages.
+
+## Necklace
+### Charm of Sinking
+Allows the player to move freely in fluids. Can be found in desert pyramids, shipwrecks and village temples.
+### Cross Necklace
+Increases the length of invincibility after taking damage. Can be found in bastion treasure chests, nether fortresses, pillager outposts and large underwater ruins.
+### Flame Pendant
+Has a chance to light attacking entities on fire. Can be found in desert pyramids and bastion stables.
+### Panic Necklace
+Gives the player a short speed status effect after taking damage. Can be found in abandoned mineshafts, bastion treasure chests and pillager outposts.
+### Lucky Scarf
+Applies an extra level of fortune to mined blocks. Can be found in treasure chests, ruined portals, strongholds and underwater ruins.
+### Scarf of Invisibility
+Turns the player invisible. Can be found in desert pyramids, pillager outposts, shipwrecks and village tanneries.
+### Shock Pendant
+Has a chance to strike attacking entities with lightning. Can be found in desert pyramids.
+### Thorn Pendant
+Has a chance to damage attacking entities. Can be found in desert pyramids and ruined portals.
+
+## Belt
+### Antidote Vessel
+Greatly reduces the duration of negative status effects. Can be found in strongholds, bastion treasure chests and village temples.
+### Cloud in a Bottle
+Allows the player to double jump. Can be found in pillager outposts, large underwater ruins, end cities and abandoned mineshafts.
+### Crystal Heart
+Increases the player's maximum health with 5 hearts. Can be found in bastion treasure chests, end cities and pillager outposts.
+### Helium Flamingo
+Allows the player to swim through the air for a short period of time. Can be found in end cities and strongholds.
+### Obsidian Skull
+Applies a 30 second fire resistance effect to the player after taking fire damage, with a 60 second cooldown. Can be found in ruined portals, shipwrecks and abandoned mineshafts.
+### Universal Attractor
+Attracts nearby items. Can be found in desert pyramids, ruined portals and shipwrecks.
+
+## Hands
+### Digging Claws
+Increases the players mining speed, and increases the players base mining level to stone. Can be found in abandoned mineshafts, buried treasure chests and village toolsmiths.
+### Feral Claws
+Increases the players attack speed. Can be found in shipwrecks, buried treasure chests and village weaponsmiths.
+### Fire Gauntlet
+Causes the player's melee attacks to set entities on fire. Can be found in ruined portals, large underwater ruins and bastion treasure chests.
+### Golden Hook
+Increases experience dropped from creatures by 75%. Can be found in buried treasure chests, shipwrecks and bastion treasure chests.
+### Pocket Piston
+Increases knockback dealt by the player. Can be be found in pillager outposts, nether fortresses and village toolsmiths.
+### Power Glove
+The player's attacks deal 4 additional damage. Can be found in pillager outposts, ruined portals, strongholds and large underwater ruins.
+### Vampiric Glove
+The player is healed 20% of the damage dealt by melee attacks. Can be found in abandoned mineshafts, desert pyramids and village armorers.
+
+## Feet
+### Aqua-Dashers
+Allows the player to sprint on water and lava. Can be found in abandoned mineshafts, buried treasure chests and strongholds.
+### Bunny Hoppers
+Increases the player's jump height and prevents fall damage. Can be found in jungle temples, buried treasure chests, bastion stables and village tanneries.
+### Flippers
+Increases the player's swimming speed by 100%. Can be found in buried treasure chests, shipwrecks and large underwater ruins.
+### Kitty Slippers
+Creepers don't target and run away from the player. Can be found in jungle temples, buried treasure chests and village tanneries.
+### Running Shoes
+Increases the player's movement speed by 40%, and increases the players step height, both while sprinting. Can be found in shipwrecks, nether fortresses and village armorers.
+### Steadfast Spikes
+Increases the player's knockback resistance to 100%. Can be found in pillager outposts, shipwrecks, bastion treasure chests and village armorers.
