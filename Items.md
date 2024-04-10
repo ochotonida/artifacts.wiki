@@ -5,7 +5,7 @@ To place artifacts on armor stands, like shown in the pictures, see Curious Armo
 ## Miscellaneous
 ### Everlasting Beef, Eternal Steak
 <ul>
-A food item that does not get consumed when you eat it, with a 15 second cooldown. Drops from cows killed by players with a 1/500 drop rate, not affected by Looting. Can rarely also be found in bastion stables and village butchers.
+A food item that does not get consumed when you eat it, with a 15 second cooldown. Everlasting beef drops from cows killed by players with a 1/500 drop rate, not affected by Looting. Can rarely also be found in bastion stables and village butchers. The drop rate of everlasting beef from cows can be changed in the config.
 </ul>
 
 ### Umbrella
