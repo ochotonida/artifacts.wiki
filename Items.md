@@ -4,12 +4,19 @@ To place artifacts on armor stands, like shown in the pictures, see Curious Armo
 
 ## Miscellaneous
 ### Everlasting Beef, Eternal Steak
+<ul>
 A food item that does not get consumed when you eat it, with a 15 second cooldown. Drops from cows killed by players with a 1/500 drop rate, not affected by Looting. Can rarely also be found in bastion stables and village butchers.
+</ul>
+
 ### Umbrella
+<ul>
 Acts as a shield without durability, and slows your fall when held. Can be found in buried treasure chests, desert pyramids and village tanneries.
+</ul>
+
 ### Whoopee Cushion 
 
 Occasionally plays a fart noise when worn. Equipable in any slot. Can be found in desert pyramids, village tanneries and the spawn bonus chest.
+</ul>
 
 ## Head
 
@@ -17,14 +24,23 @@ Occasionally plays a fart noise when worn. Equipable in any slot. Can be found i
 
 ### Night Vision Goggles
 Grants night vision when worn. Can be found in abandoned mineshafts, shipwrecks and ruined portals.
+</ul>
+
 ### Plastic Drinking Hat, Novelty Drinking Hat
 Reduces the time it takes to drink drinkable items by 70%, and reduces the time it takes to eat items by 40%. Can be found in abandoned mineshafts, buried treasure chests and nether fortresses.
+</ul>
+
 ### Snorkel
 Gives the player a 15 second water breathing effect. Can be found in buried treasure chests, shipwrecks and large underwater ruins.
+</ul>
+
 ### Superstitious Hat
 Applies an extra level of looting to killed entities. Can be found in pillager outposts, strongholds, large underwater ruins and abandoned mineshafts.
+</ul>
+
 ### Villager Hat
 Decreases trading prices with villagers. Can be found in villages.
+</ul>
 
 ## Necklace
 
@@ -32,20 +48,35 @@ Decreases trading prices with villagers. Can be found in villages.
 
 ### Charm of Sinking
 Allows the player to move freely in fluids. Can be found in desert pyramids, shipwrecks and village temples.
+</ul>
+
 ### Cross Necklace
 Increases the length of invincibility after taking damage. Can be found in bastion treasure chests, nether fortresses, pillager outposts and large underwater ruins.
+</ul>
+
 ### Flame Pendant
 Has a chance to light attacking entities on fire. Can be found in desert pyramids and bastion stables.
+</ul>
+
 ### Panic Necklace
 Gives the player a short speed status effect after taking damage. Can be found in abandoned mineshafts, bastion treasure chests and pillager outposts.
+</ul>
+
 ### Lucky Scarf
 Applies an extra level of fortune to mined blocks. Can be found in treasure chests, ruined portals, strongholds and underwater ruins.
+</ul>
+
 ### Scarf of Invisibility
 Turns the player invisible. Can be found in desert pyramids, pillager outposts, shipwrecks and village tanneries.
+</ul>
+
 ### Shock Pendant
 Has a chance to strike attacking entities with lightning. Can be found in desert pyramids.
+</ul>
+
 ### Thorn Pendant
 Has a chance to damage attacking entities. Can be found in desert pyramids and ruined portals.
+</ul>
 
 ## Belt
 
@@ -53,12 +84,19 @@ Has a chance to damage attacking entities. Can be found in desert pyramids and r
 
 ### Antidote Vessel
 Greatly reduces the duration of negative status effects. Can be found in strongholds, bastion treasure chests and village temples.
+</ul>
+
 ### Cloud in a Bottle
 Allows the player to double jump. Can be found in pillager outposts, large underwater ruins, end cities and abandoned mineshafts.
+</ul>
+
 ### Crystal Heart
 Increases the player's maximum health with 5 hearts. Can be found in bastion treasure chests, end cities and pillager outposts.
+</ul>
+
 ### Helium Flamingo
 Allows the player to swim through the air for a short period of time. Can be found in end cities and strongholds.
+</ul>
 ### Obsidian Skull
 Applies a 30 second fire resistance effect to the player after taking fire damage, with a 60 second cooldown. Can be found in ruined portals, shipwrecks and abandoned mineshafts.
 ### Universal Attractor
