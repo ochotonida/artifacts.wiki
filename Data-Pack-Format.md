@@ -2,7 +2,7 @@ This page lists the data pack object types/serializers that are added by Artifac
 
 ## Features
 
-#### `artifacts:campsite`
+- `artifacts:campsite`
 
    The Artifacts campsite. Uses an empty feature config.
 
