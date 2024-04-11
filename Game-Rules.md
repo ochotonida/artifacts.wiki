@@ -1,4 +1,4 @@
-Artifacts provides several game rules, which can be used to change the effects of items or make them cosmetic-only. As of the latest version, Artifacts has the following game rules:
+Starting from Minecraft 1.19.3, Artifacts provides several game rules which can be used to change the effects of items or make them cosmetic-only. As of the latest version of the mod, Artifacts has the following game rules:
 
 | Item | Game Rule Name | Default Value | Description |
 |------|-----------|---------------|-------------|
