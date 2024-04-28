@@ -59,6 +59,6 @@ This page lists the data pack object types/serializers that are added by Artifac
   - `lootTable`: the loot table that loot is generated from.
   - `replace`: (optional, default = false) whether the loot generated previously should be completely replaced by the rolled loot table.
   
-  Used in combination with the `forge:loot_table_id`/`neoforge:loot_table_id` loot condition to add loot to existing loot tables.
+  Used in combination with the `forge:loot_table_id`/`neoforge:loot_table_id` loot condition to add loot to existing loot tables. The `replace` option is used for archaeology loot.
 
   Note: due to how the `loot_table_id` loot condition works, items will only be added to the generated loot if the target loot table is the actual loot table being rolled. If a loot table references other loot tables, only the top-level loot table will have its loot modified, the loot from any referenced loot tables will remain unchanged.
