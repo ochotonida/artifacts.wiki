@@ -20,11 +20,11 @@ Occasionally plays a fart noise when worn. Equipable in any slot. Can be found i
 
 ## Head
 
-![](https://github.com/ochotonida/artifacts/assets/37985539/b9f46915-2e5d-42ba-82eb-56397f484a61)
+![](https://github.com/ochotonida/artifacts/assets/37985539/a9d2fefe-9ca4-4fc7-bfe3-63381184b6b3)
 
 ### Night Vision Goggles
 <ul>
-Grants night vision when worn. Can be found in abandoned mineshafts, shipwrecks and ruined portals.
+Grants a small amount of night vision when worn. Can be found in abandoned mineshafts, shipwrecks and ruined portals.
 </ul>
 
 ### Plastic Drinking Hat, Novelty Drinking Hat
@@ -45,6 +45,16 @@ Applies an extra level of looting to killed entities. Can be found in pillager o
 ### Villager Hat
 <ul>
 Decreases trading prices with villagers. Can be found in villages.
+</ul>
+
+### Cowboy Hat
+<ul>
+Increases the speed of ridden mounts.
+</ul>
+
+### Angler's Hat
+<ul>
+Applies an extra level of Lure and Luck of the Sea when fishing.
 </ul>
 
 ## Necklace
@@ -93,7 +103,7 @@ Has a chance to damage attacking entities. Can be found in desert pyramids and r
 
 ## Belt
 
-![](https://github.com/ochotonida/artifacts/assets/37985539/580609d7-668f-4917-a0cb-00a48860e949)
+![](https://github.com/ochotonida/artifacts/assets/37985539/d7824731-70f2-4bad-a25d-7ba21dff2141)
 
 ### Antidote Vessel
 <ul>
@@ -125,9 +135,14 @@ Applies a 30 second fire resistance effect to the player after taking fire damag
 Attracts nearby items. Can be found in desert pyramids, ruined portals and shipwrecks.
 </ul>
 
+### Chorus Totem
+<ul>
+A fatal hit teleports the player somewhere else, consuming the item.
+<ul/>
+
 ## Hands
 
-![](https://github.com/ochotonida/artifacts/assets/37985539/d660ac25-dbe7-4cc4-99a7-b10dfa34148b)
+![](https://github.com/ochotonida/artifacts/assets/37985539/4fa5542a-5a40-4aa5-9fc9-5e27feeedf21)
 
 ### Digging Claws
 <ul>
@@ -164,9 +179,19 @@ The player's attacks deal 4 additional damage. Can be found in pillager outposts
 The player is healed 20% of the damage dealt by melee attacks. Can be found in abandoned mineshafts, desert pyramids and village armorers.
 </ul>
 
+### Onion Ring
+<ul>
+Grants a temporary haste effect after eating food.
+</ul>
+
+### Pickaxe Heater
+<ul>
+Automatically smelts mined ores.
+</ul>
+
 ## Feet
 
-![](https://github.com/ochotonida/artifacts/assets/37985539/1aa7ab4c-83e3-4922-92e8-1296174fce04)
+![](https://github.com/ochotonida/artifacts/assets/37985539/ca1dd853-bc8e-4401-8863-ea3c4f5ade32)
 
 ### Aqua-Dashers
 <ul>
@@ -196,4 +221,14 @@ Increases the player's movement speed by 40%, and increases the players step hei
 ### Steadfast Spikes
 <ul>
 Increases the player's knockback resistance to 100%. Can be found in pillager outposts, shipwrecks, bastion treasure chests and village armorers.
+</ul>
+
+### Snowshoes
+<ul>
+Allows the player to walk on powdered snow, and makes ice less slippery.
+</ul>
+
+### Rooted Boots
+<ul>
+Slowly restores the player's hunger bar when walking on grass.
 </ul>
