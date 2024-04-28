@@ -24,17 +24,17 @@ Occasionally plays a fart noise when worn. Equipable in any slot. Can be found i
 
 ### Night Vision Goggles
 <ul>
-Grants a small amount of night vision when worn. Can be found in abandoned mineshafts, shipwrecks and ruined portals.
+Grants a small amount of night vision when worn. Can be found in abandoned mineshafts, shipwrecks and ruined portals. Very rarely worn by naturally spawned skeletons.
 </ul>
 
 ### Plastic Drinking Hat, Novelty Drinking Hat
 <ul>
-Reduces the time it takes to drink drinkable items by 70%, and reduces the time it takes to eat items by 40%. Can be found in abandoned mineshafts, buried treasure chests and nether fortresses.
+Reduces the time it takes to drink drinkable items by 70%, and reduces the time it takes to eat items by 40%. Can be found in abandoned mineshafts, buried treasure chests and nether fortresses. Very rarely worn by naturally spawned skeletons.
 </ul>
 
 ### Snorkel
 <ul>
-Gives the player a 15 second water breathing effect. Can be found in buried treasure chests, shipwrecks and large underwater ruins.
+Gives the player a 15 second water breathing effect. Can be found in buried treasure chests, shipwrecks and large underwater ruins. Very rarely worn by naturally spawned drowned.
 </ul>
 
 ### Superstitious Hat
@@ -44,17 +44,17 @@ Applies an extra level of looting to killed entities. Can be found in pillager o
 
 ### Villager Hat
 <ul>
-Decreases trading prices with villagers. Can be found in villages.
+Decreases trading prices with villagers. Can be found in villages and igloos.
 </ul>
 
 ### Cowboy Hat
 <ul>
-Increases the speed of ridden mounts.
+Increases the speed of ridden mounts. Can be found in nether fortresses, bastion stables and ruined portals. Very rarely worn by naturally spawned zombies.
 </ul>
 
 ### Angler's Hat
 <ul>
-Applies an extra level of Lure and Luck of the Sea when fishing.
+Applies an extra level of Lure and Luck of the Sea when fishing. Can be found in village tanneries, buried treasure chests, jungle temples and large underwater ruins.
 </ul>
 
 ## Necklace
@@ -63,7 +63,7 @@ Applies an extra level of Lure and Luck of the Sea when fishing.
 
 ### Charm of Sinking
 <ul>
-Allows the player to move freely in fluids. Can be found in desert pyramids, shipwrecks and village temples.
+Allows the player to move freely in fluids. Can be found in desert pyramids, shipwrecks, ancient cities and village temples.
 </ul>
 
 ### Cross Necklace
@@ -73,7 +73,7 @@ Increases the length of invincibility after taking damage. Can be found in basti
 
 ### Flame Pendant
 <ul>
-Has a chance to light attacking entities on fire. Can be found in desert pyramids and bastion stables.
+Has a chance to light attacking entities on fire. Can be found in desert pyramids and bastion stables. Very rarely worn by naturally spawned skeletons.
 </ul>
 
 ### Panic Necklace
@@ -83,22 +83,22 @@ Gives the player a short speed status effect after taking damage. Can be found i
 
 ### Lucky Scarf
 <ul>
-Applies an extra level of fortune to mined blocks. Can be found in treasure chests, ruined portals, strongholds and underwater ruins.
+Applies an extra level of fortune to mined blocks. Can be found in treasure chests, ruined portals, strongholds, igloos and underwater ruins.
 </ul>
 
 ### Scarf of Invisibility
 <ul>
-Turns the player invisible. Can be found in desert pyramids, pillager outposts, shipwrecks and village tanneries.
+Turns the player invisible. Can be found in desert pyramids, pillager outposts, shipwrecks and village tanneries. Very rarely worn by naturally spawned zombies.
 </ul>
 
 ### Shock Pendant
 <ul>
-Has a chance to strike attacking entities with lightning. Can be found in desert pyramids.
+Has a chance to strike attacking entities with lightning. Can be found in desert pyramids and ancient cities.
 </ul>
 
 ### Thorn Pendant
 <ul>
-Has a chance to damage attacking entities. Can be found in desert pyramids and ruined portals.
+Has a chance to damage attacking entities. Can be found in desert pyramids and ruined portals. Very rarely worn by naturally spawned husks.
 </ul>
 
 ## Belt
@@ -107,7 +107,7 @@ Has a chance to damage attacking entities. Can be found in desert pyramids and r
 
 ### Antidote Vessel
 <ul>
-Greatly reduces the duration of negative status effects. Can be found in strongholds, bastion treasure chests and village temples.
+Greatly reduces the duration of negative status effects. Can be found in strongholds, bastion treasure chests and village temples. Very rarely worn by naturally spawned wither skeletons.
 </ul>
 
 ### Cloud in a Bottle
@@ -122,22 +122,22 @@ Increases the player's maximum health with 5 hearts. Can be found in bastion tre
 
 ### Helium Flamingo
 <ul>
-Allows the player to swim through the air for a short period of time. Can be found in end cities and strongholds.
+Allows the player to swim through the air for a short period of time. Can be found in end cities, ancient cities and strongholds.
 </ul>
 
 ### Obsidian Skull
 <ul>
-Applies a 30 second fire resistance effect to the player after taking fire damage, with a 60 second cooldown. Can be found in ruined portals, shipwrecks and abandoned mineshafts.
+Applies a 30 second fire resistance effect to the player after taking fire damage, with a 60 second cooldown. Can be found in ruined portals, shipwrecks and abandoned mineshafts. Very rarely worn by naturally spawned piglins.
 </ul>
 
 ### Universal Attractor
 <ul>
-Attracts nearby items. Can be found in desert pyramids, ruined portals and shipwrecks.
+Attracts nearby items. Can be found in desert pyramids, ruined portals and shipwrecks. Very rarely worn by naturally spawned piglins.
 </ul>
 
 ### Chorus Totem
 <ul>
-A fatal hit teleports the player somewhere else, consuming the item.
+A fatal hit teleports the player somewhere else, consuming the item. Can be found in end cities and woodland mansions.
 </ul>
 
 ## Hands
@@ -156,12 +156,12 @@ Increases the players attack speed. Can be found in shipwrecks, buried treasure 
 
 ### Fire Gauntlet
 <ul>
-Causes the player's melee attacks to set entities on fire. Can be found in ruined portals, large underwater ruins and bastion treasure chests.
+Causes the player's melee attacks to set entities on fire. Can be found in ruined portals, large underwater ruins and bastion treasure chests. Very rarely worn by naturally spawned wither skeletons.
 </ul>
 
 ### Golden Hook
 <ul>
-Increases experience dropped from creatures by 75%. Can be found in buried treasure chests, shipwrecks and bastion treasure chests.
+Increases experience dropped from creatures by 75%. Can be found in buried treasure chests, shipwrecks and bastion treasure chests. Very rarely worn by naturally spawned piglins.
 </ul>
 
 ### Pocket Piston
@@ -176,17 +176,17 @@ The player's attacks deal 4 additional damage. Can be found in pillager outposts
 
 ### Vampiric Glove
 <ul>
-The player is healed 20% of the damage dealt by melee attacks. Can be found in abandoned mineshafts, desert pyramids and village armorers.
+The player is healed 20% of the damage dealt by melee attacks. Can be found in abandoned mineshafts, desert pyramids and village armorers. Very rarely worn by naturally spawned husks.
 </ul>
 
 ### Onion Ring
 <ul>
-Grants a temporary haste effect after eating food.
+Grants a temporary haste effect after eating food. Can be found in abandoned mineshafts, ancient cities and desert pyramids. Very rarely worn by naturally spawned piglin brutes.
 </ul>
 
 ### Pickaxe Heater
 <ul>
-Automatically smelts mined ores.
+Automatically smelts mined ores. Can be found in abandoned mineshafts, bastion stables, strongholds and ancient cities.
 </ul>
 
 ## Feet
@@ -195,17 +195,17 @@ Automatically smelts mined ores.
 
 ### Aqua-Dashers
 <ul>
-Allows the player to sprint on water and lava. Can be found in abandoned mineshafts, buried treasure chests and strongholds.
+Allows the player to sprint on water and lava. Can be found in abandoned mineshafts, buried treasure chests, ancient cities and strongholds.
 </ul>
 
 ### Bunny Hoppers
 <ul>
-Increases the player's jump height and prevents fall damage. Can be found in jungle temples, buried treasure chests, bastion stables and village tanneries.
+Increases the player's jump height and prevents fall damage. Can be found in jungle temples, buried treasure chests, bastion stables and village tanneries. Very rarely worn by naturally spawned zombies.
 </ul>
 
 ### Flippers
 <ul>
-Increases the player's swimming speed by 100%. Can be found in buried treasure chests, shipwrecks and large underwater ruins.
+Increases the player's swimming speed by 100%. Can be found in buried treasure chests, shipwrecks and large underwater ruins. Very rarely worn by naturally spawned drowned.
 </ul>
 
 ### Kitty Slippers
@@ -220,15 +220,15 @@ Increases the player's movement speed by 40%, and increases the players step hei
 
 ### Steadfast Spikes
 <ul>
-Increases the player's knockback resistance to 100%. Can be found in pillager outposts, shipwrecks, bastion treasure chests and village armorers.
+Increases the player's knockback resistance to 100%. Can be found in pillager outposts, shipwrecks, bastion treasure chests and village armorers. Very rarely worn by naturally spawned strays.
 </ul>
 
 ### Snowshoes
 <ul>
-Allows the player to walk on powdered snow, and makes ice less slippery.
+Allows the player to walk on powdered snow, and makes ice less slippery. Can be found in snowy and taiga villages, igloos and ancient cities. Very rarely worn by naturally spawned strays.
 </ul>
 
 ### Rooted Boots
 <ul>
-Slowly restores the player's hunger bar when walking on grass.
+Slowly restores the player's hunger bar when walking on grass. Can be found in jungle temples, pillager outposts, strongholds and ancient cities.
 </ul>
