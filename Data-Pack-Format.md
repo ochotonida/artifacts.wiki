@@ -65,4 +65,4 @@ This page lists the data pack object types/serializers that are added by Artifac
 
 - `artifacts:smelt_ores_with_pickaxe_heater`
   
-  If the mined block is an ore, smelts any raw ores that the block may have dropped.
+  If the mined block is an ore, smelts any raw ores that the block may have dropped, if the player is wearing a pickaxe heater.
