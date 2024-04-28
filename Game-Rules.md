@@ -10,8 +10,8 @@ Starting from Minecraft 1.19.3, Artifacts provides several game rules which can 
 | Charm of Sinking | `artifacts.charmOfSinking.enabled` | True | Whether the Charm of Sinking is enabled |
 | Chorus Totem | `artifacts.chorusTotem.cooldown` | 0 seconds | The amount of seconds the Chorus Totem goes on cooldown for after activating. |
 | | `artifacts.chorusTotem.doConsumeOnUse` | True | Whether the Chorus Totem is consumed after activating. |
-| | `artifacts.chorusTotem.healthRestored | 10 health points | The amount of health that is restored when the Chorus Totem is activated |
-| | `artifacts.chorusTotem.teleportationChance | 100% | The probability that the Chorus Totem activates when the player dies. Set this game rule to 0 to make this item cosmetic-only |
+| | `artifacts.chorusTotem.healthRestored` | 10 health points | The amount of health that is restored when the Chorus Totem is activated |
+| | `artifacts.chorusTotem.teleportationChance` | 100% | The probability that the Chorus Totem activates when the player dies. Set this game rule to 0 to make this item cosmetic-only |
 | Cloud in a Bottle | `artifacts.cloudInABottle.enabled` | True | Whether the Cloud in a Bottle is enabled |
 |                   | `artifacts.cloudInABottle.sprintJumpHorizontalVelocity` | 50% | The amount of additional horizontal momentum the player gets when double jumping |
 |                   | `artifacts.cloudInABottle.sprintJumpVerticalVelocity` | 50% | The amount of additional vertical momentum the player gets when double jumping |
