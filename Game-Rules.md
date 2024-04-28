@@ -8,9 +8,14 @@ Starting from Minecraft 1.19.3, Artifacts provides several game rules which can 
 | Bunny Hoppers | `artifacts.bunnyHoppers.doCancelFallDamage` | True | Whether the bunny hoppers cancel the player's fall damage |
 |               | `artifacts.bunnyHoppers.jumpBoostLevel` | 2 | The level of the jump boost status effect applied by the Bunny Hoppers. Set this game rule to 0 and `doCancelFallDamage` to `false` to make this item cosmetic-only |
 | Charm of Sinking | `artifacts.charmOfSinking.enabled` | True | Whether the Charm of Sinking is enabled |
+| Chorus Totem | `artifacts.chorusTotem.cooldown` | 0 seconds | The amount of seconds the Chorus Totem goes on cooldown for after activating. |
+| | `artifacts.chorusTotem.doConsumeOnUse` | True | Whether the Chorus Totem is consumed after activating. |
+| | `artifacts.chorusTotem.healthRestored | 10 health points | The amount of health that is restored when the Chorus Totem is activated |
+| | `artifacts.chorusTotem.teleportationChance | 100% | The probability that the Chorus Totem activates when the player dies. Set this game rule to 0 to make this item cosmetic-only |
 | Cloud in a Bottle | `artifacts.cloudInABottle.enabled` | True | Whether the Cloud in a Bottle is enabled |
 |                   | `artifacts.cloudInABottle.sprintJumpHorizontalVelocity` | 50% | The amount of additional horizontal momentum the player gets when double jumping |
 |                   | `artifacts.cloudInABottle.sprintJumpVerticalVelocity` | 50% | The amount of additional vertical momentum the player gets when double jumping |
+| Cowboy Hat | `artifacts.cowboyHat.speedLevel` | 2 | The level of the speed status effect that is applied by the Cowboy Hat |
 | Cross Necklace | `artifacts.crossNecklace.bonusInvincibilityTicks` | 20 ticks | The number of additional ticks the player stays invincible after taking damage. Set this game rule to 0 to make this item cosmetic-only |
 | Cross Necklace | `artifacts.crossNecklace.cooldown` | 0 seconds | The amount of seconds the Cross Necklace goes on cooldown for after taking damage |
 | Crystal Heart | `artifacts.crystalHeart.healthBonus` | 10 health points | The amount of additional health points the Crystal Heart applies to the player. Set this game rule to 0 to make this item cosmetic-only |
@@ -30,24 +35,32 @@ Starting from Minecraft 1.19.3, Artifacts provides several game rules which can 
 |                 | `artifacts.heliumFlamingo.rechargeDuration` | 15 seconds | The amount of time in seconds it takes for the Helium Flamingo to recharge |
 | Kitty Slippers | `artifacts.kittySlippers.enabled` | True | Whether the Kitty Slippers are enabled
 | Lucky Scarf | `artifacts.luckyScarf.fortuneBonus` | 1 | The amount of additional levels of fortune that are applied when breaking a block. Set this game rule to 0 to make this item cosmetic-only |
-| Night Vision Goggles | `artifacts.nightVisionGoggles.enabled` | True | Whether the Night Vision Goggles are enabled
+| Night Vision Goggles | `artifacts.nightVisionGoggles.strength` | 25% | Affects the brightness of the night vision effect applied by the night vision goggles. Set this game rule to 0 to make this item cosmetic-only
 | Obsidian Skull       | `artifacts.obsidianSkull.fireResistanceCooldown` | 60 seconds | The amount time in seconds the Obsidian Skull goes on cooldown for after taking fire damage |
 |                      | `artifacts.obsidianSkull.fireResistanceDuration` | 30 seconds | The duration of the fire resistance effect applied after taking fire damage. Set this game rule to 0 to make this item cosmetic-only |
+| Onion Ring | `artifacts.onionRing.hasteDurationPerFoodPoint` | 6 seconds | The amount of seconds of Haste the player gets per food point worth of food eaten. Set this game rule to 0 to make this item cosmetic-only |
+| | `artifacts.onionRing.hasteLevel` | 2 | The level of the haste status effect applied by the onion ring |
 | Panic Necklace       | `artifacts.panicNecklace.cooldown` | 0 seconds | The amount time in seconds the Panic Necklace goes on cooldown for after taking damage |
 |                      | `artifacts.panicNecklace.speedDuration` | 8 seconds | The duration of the speed status effect applied by the Panic Necklace |
 |                      | `artifacts.panicNecklace.speedLevel` | 1 | The level of the speed status effect applied by the Panic Necklace |
+| Pickaxe Heater | `artifacts.pickaxeHeater.enabled` | True | Whether the effects of this item are enabled
 | Plastic Drinking Hat, Novelty Drinking Hat | `artifacts.plasticDrinkingHat.drinkingDurationMultiplier` <br> `artifacts.noveltyDrinkingHat.drinkingDurationMultiplier` | 30% | The amount of time the use animation of a drinkable item is reduced to, as a percentage of the normal use duration |
 |                                            | `artifacts.plasticDrinkingHat.eatingDurationMultiplier` <br> `artifacts.noveltyDrinkingHat.eatingDurationMultiplier` | 60% | The amount of time the use animation of an edible item is reduced to, as a percentage of the normal use duration. Set this game rule and `drinkingDurationMultiplier` to 0 to make this item cosmetic-only |
 | Pocket Piston | `artifacts.pocketPiston.knockbackStrength` | 15 | The amount of additional knockback applied to struck entities. Set this game rule to 0 to disable this item |
 | Power Glove | `artifacts.powerGlove.attackDamageBonus` | 4 damage | The amount of extra damage that is applied when hitting entities |
+| Rooted Boots | `artifacts.rootedBoots.doGrowPlantsAfterEating | True | Whether a bone meal effect is applied when a player eats food while standing on grass with the Rooted Boots
+| | `artifacts.rootedBoots.enabled` | True | Whether the effects of this item are enabled |
+| | `artifacts.rootedBoots.hungerReplenishingDuration | 15 seconds | The time it takes to restore a single point of hunger while wearing the Rooted Boots |
 | Running Shoes | `artifacts.runningShoes.doIncreaseStepHeight` | True | Whether the step height of the player is increased by the Running Shoes |
 |               | `artifacts.runningShoes.speedBonus` | 40% | The amount of additional speed granted by the Running Shoes. Set this game rule to 0 and `doIncreaseStepHeight` to False to make this item cosmetic-only |
 | Scarf of Invisibility | `artifacts.scarfOfInvisibility.enabled` | True | Whether the Scarf of Invisibility makes the player Invisible |
 | Shock Pendant | `artifacts.shockPendant.cooldown` | 0 seconds | The amount of time in seconds the Shock Pendant goes on cooldown for after summoning a lightning bolt |
 |               | `artifacts.shockPendant.doCancelLightningDamage` | True | Whether the Shock Pendant makes the player immune to lightning damage |
 |               | `artifacts.shockPendant.strikeChance` | 25% | The probability that lightning strikes an attacking entity. Set this game rule to 0 to make this item cosmetic-only |
-|         | `artifacts.snorkel.waterBreathingDuration` | 15 seconds | The amount of time the player can stay underwater before their air meter starts depleting. Set this game rule to 0 to make this item cosmetic-only |
+| Snorkel | `artifacts.snorkel.waterBreathingDuration` | 15 seconds | The amount of time the player can stay underwater before their air meter starts depleting. Set this game rule to 0 to make this item cosmetic-only |
 |         | `artifacts.snorkel.isInfinite` | True | Whether the snorkel provides infinite water breathing |
+| Snowshoes | `artifacts.snowshoes.allowWalkingOnPowderSnow` | True | Whether players wearing the Snowshoes can walk on powdered snow |
+| | `artifacts.snowshoes.slipperynessReduction | 100% | How much the slipperyness of ice is decreased when wearing the Snowshoes. Set this game rule to 0 and `allowWalkingOnPowderSnow` to false to make this item cosmetic-only |
 | Steadfast Spikes | `artifacts.steadfastSpikes.enabled` | True | Whether the Steadfast Spikes are enabled |
 |                  | `artifacts.steadfastSpikes.knockbackResistance` | 10 | The amount of knockback resistance this item applies to the player |
 | Superstitious Hat | `artifacts.superstitiousHat.lootingLevelBonus` | 1 | The amount of additional levels of looting that are applied when the player kills an entity |
