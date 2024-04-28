@@ -34,16 +34,17 @@ This page lists the data pack object types/serializers that are added by Artifac
 
 ## Loot Conditions
 
-- `artifacts:configurable_random_chance`
+- `artifacts:artifact_rarity_adjusted_chance`
   - `default_probability`: the probability that this loot condition succeeds when `artifactRarity` is set to 1.
 
   Similar to `minecraft:random_chance`, but the actual probability used is weighted closer to 0 or 1 depending on the `artifactRarity` value in the Artifacts config.
   The actual probability used is *p* ÷ (*p* + *r* - *p* × *r*), where *p* is the `default_probability` field and *r* is the `artifactRarity` value set in the config.
   This loot condition always fails if the `artifactRarity` value in the config is greater than 9999.
 
-- `artifacts:everlasting_beef_chance`
+- `artifacts:config_value_chance`
+  - `config`: either `archaeology`, `entity_equipment` or `everlasting_beef`
 
-  Succeeds if a randomly generated number between 0 and 1 is smaller than the `everlastingBeefChance` value set in the config.
+  Succeeds if a randomly generated number between 0 and 1 is smaller than the associated value set in the config.
 
 ## Loot Modifiers (Forge/NeoForge Only)
 - `artifacts:roll_loot_table`
