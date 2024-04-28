@@ -1,10 +1,11 @@
 This page lists the data pack object types/serializers that are added by Artifacts. Unless you want to know something specific about the data pack that comes with the mod, you probably don't need these.
 
 ## Tags
-#### Items
+#### Blocks
 - `artifacts:mineable/digging_claws`: Blocks that the digging claws can harvest, if they have the correct tool tier. Contains `#mineable/pickaxe`, `#mineable/axe`, `#mineable/shovel` and `#mineable/hoe` by default
 - `artifacts:campsite_chests`: Chests that can generate inside campsite when the `useModdedChests` config option is turned on. Includes the vanilla chest and wooden chests from Quark
-#### Blocks
+- `artifacts:rooted_boots_grass`: Blocks that restore hunger with the Rooted Boots. Contains `#animals_spawneable_on` by default.
+#### Items
 - `artifacts:artifacts`: Contains all artifacts. Used in the Amateur Archaeologist advancement
 #### Entity Types
 - `artifacts:creepers`: Entities that avoid players wearing the Kitty Slippers. Includes creepers from creeper overhaul by default
@@ -46,9 +47,17 @@ This page lists the data pack object types/serializers that are added by Artifac
 
   Succeeds if a randomly generated number between 0 and 1 is smaller than the associated value set in the config.
 
+## Loot Functions
+
+- `artifacts:replace_with_loot_table`
+  - `loot_table`: the loot table to roll from
+  
+  Replaces the item with an item rolled from a loot table. Logs an error unless exactly 1 item was generated from the loot table. Used for archaeology loot in the Fabric version of Artifacts.
+
 ## Loot Modifiers (Forge/NeoForge Only)
 - `artifacts:roll_loot_table`
   - `lootTable`: the loot table that loot is generated from.
+  - `replace`: (optional, default = false) whether the loot generated previously should be completely replaced by the rolled loot table.
   
   Used in combination with the `forge:loot_table_id`/`neoforge:loot_table_id` loot condition to add loot to existing loot tables.
 
