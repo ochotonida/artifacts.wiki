@@ -138,7 +138,7 @@ Attracts nearby items. Can be found in desert pyramids, ruined portals and shipw
 ### Chorus Totem
 <ul>
 A fatal hit teleports the player somewhere else, consuming the item.
-<ul/>
+</ul>
 
 ## Hands
 
