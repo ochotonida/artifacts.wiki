@@ -60,7 +60,7 @@ Starting from Minecraft 1.19.3, Artifacts provides several game rules which can 
 | Snorkel | `artifacts.snorkel.waterBreathingDuration` | 15 seconds | The amount of time the player can stay underwater before their air meter starts depleting. Set this game rule to 0 to make this item cosmetic-only |
 |         | `artifacts.snorkel.isInfinite` | True | Whether the snorkel provides infinite water breathing |
 | Snowshoes | `artifacts.snowshoes.allowWalkingOnPowderSnow` | True | Whether players wearing the Snowshoes can walk on powdered snow |
-| | `artifacts.snowshoes.slipperynessReduction` | 100% | How much the slipperyness of ice is decreased when wearing the Snowshoes. Set this game rule to 0 and `allowWalkingOnPowderSnow` to false to make this item cosmetic-only |
+| | `artifacts.snowshoes.slipperinessReduction` | 100% | How much the slipperiness of ice is decreased when wearing the Snowshoes. Set this game rule to 0 and `allowWalkingOnPowderSnow` to false to make this item cosmetic-only |
 | Steadfast Spikes | `artifacts.steadfastSpikes.enabled` | True | Whether the Steadfast Spikes are enabled |
 |                  | `artifacts.steadfastSpikes.knockbackResistance` | 10 | The amount of knockback resistance this item applies to the player |
 | Superstitious Hat | `artifacts.superstitiousHat.lootingLevelBonus` | 1 | The amount of additional levels of looting that are applied when the player kills an entity |
