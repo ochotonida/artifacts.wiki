@@ -1,4 +1,4 @@
-In versions of Artifacts for Minecraft 1.20.6 and above, these game rules have been replaced by a config file and an in-game config screen.
+*In versions of Artifacts for Minecraft 1.20.6 and above, the game rules on this page have been replaced by a config file and an in-game config screen.*
 
 Starting from Minecraft 1.19.3, Artifacts provides several game rules which can be used to change the effects of items or make them cosmetic-only, replacing the server config options available in older Forge versions of the mod. As of version 10.0.10, Artifacts has the following game rules:
 
