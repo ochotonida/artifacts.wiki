@@ -13,7 +13,7 @@ A food item that does not get consumed when you eat it, with a 15 second cooldow
 Acts as a shield without durability, and slows your fall when held. Can be found in buried treasure chests, desert pyramids and village tanneries. Can be found through archaeology in desert wells.
 </ul>
 
-### Whoopee Cushion 
+### Whoopee Cushion
 <ul>
 Occasionally plays a fart noise when worn. Equipable in any slot. Can be found in desert pyramids, village tanneries and the spawn bonus chest. Can be found through archaeology in trail ruins.
 </ul>
@@ -109,7 +109,7 @@ Shrinks the wearer. Can be found in Village weapon smiths, nether fortresses, ru
 
 ## Belt
 
-![](https://github.com/ochotonida/artifacts/assets/37985539/d7824731-70f2-4bad-a25d-7ba21dff2141)
+![](https://github.com/ochotonida/artifacts/assets/37985539/cc230066-96db-42de-b72f-1990da6aa8ea)
 
 ### Antidote Vessel
 <ul>
@@ -153,7 +153,7 @@ Causes ender pearls not to be consumed but cost hunger instead. Also removes dam
 
 ## Hands
 
-![](https://github.com/ochotonida/artifacts/assets/37985539/4fa5542a-5a40-4aa5-9fc9-5e27feeedf21)
+![](https://github.com/ochotonida/artifacts/assets/37985539/6fa1bc37-8651-413e-af20-ee98affae64b)
 
 ### Digging Claws
 <ul>
@@ -207,7 +207,7 @@ Has a chance to apply a wither effect when attacking an entity. Can be found in 
 
 ## Feet
 
-![](https://github.com/ochotonida/artifacts/assets/37985539/ca1dd853-bc8e-4401-8863-ea3c4f5ade32)
+![](https://github.com/ochotonida/artifacts/assets/37985539/3eb5965d-4e69-42a5-bb31-fb76a6be0d02)
 
 ### Aqua-Dashers
 <ul>
