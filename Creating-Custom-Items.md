@@ -1,5 +1,3 @@
-(This page describes currently unreleased content)
-
 Starting from Minecraft 1.20.6, Artifacts allows the creation of custom items through the `artifacts:abilities` item component. The component is a list of entries, each containing a `type` field, which specifies the ability type to use, and optionally some additional fields depending on the ability type used. For example, the following command spawns an Iron Helmet that allows the player to double jump, and applies 5 seconds of haste every time the player takes damage:
 ```
 /give @a iron_helmet[
