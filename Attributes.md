@@ -1,4 +1,5 @@
 (This page describes currently unreleased features)
+
 Starting from Minecraft 1.20.6, many of Artifacts' abilities are implemented as attributes. Below is a list of all attributes that are available in the latest version of the mod.
 
 | Attribute | Base Value | Range | Description |
