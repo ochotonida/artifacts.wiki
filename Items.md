@@ -59,7 +59,7 @@ Applies an extra level of Lure and Luck of the Sea when fishing. Can be found in
 
 ## Necklace
 
-![](https://github.com/ochotonida/artifacts/assets/37985539/3c86bd3b-445c-40b3-8792-4d83647c2cac)
+![](https://github.com/ochotonida/artifacts/assets/37985539/6b5205e6-32f9-402c-87fd-847f741a0fb2)
 
 ### Charm of Sinking
 <ul>
@@ -101,6 +101,12 @@ Has a chance to strike attacking entities with lightning. Can be found in desert
 Has a chance to damage attacking entities. Can be found in desert pyramids and ruined portals. Very rarely worn by naturally spawned husks. Can be found through archaeology in trail ruins.
 </ul>
 
+
+### Charm of Shrinking
+<ul>
+Shrinks the wearer. Can be found in Village weapon smiths, nether fortresses, ruined portals and dungeons. Can be found through archaeology in trail ruins.
+</ul>
+
 ## Belt
 
 ![](https://github.com/ochotonida/artifacts/assets/37985539/d7824731-70f2-4bad-a25d-7ba21dff2141)
@@ -138,6 +144,11 @@ Attracts nearby items. Can be found in desert pyramids, ruined portals and shipw
 ### Chorus Totem
 <ul>
 A fatal hit teleports the player somewhere else, consuming the item. Can be found in end cities and woodland mansions.
+</ul>
+
+### Warp Drive
+<ul>
+Causes ender pearls not to be consumed but cost hunger instead. Also removes damage from teleporting with an ender pearl. Can be found in village temples, end cities, dungeons and ancient cities. Can be found through archaeology in desert wells.
 </ul>
 
 ## Hands
@@ -189,6 +200,11 @@ Grants a temporary haste effect after eating food. Can be found in abandoned min
 Automatically smelts mined ores. Can be found in abandoned mineshafts, bastion stables, strongholds and ancient cities. Can be found through archaeology in trail ruins.
 </ul>
 
+### Withered Bracelet
+<ul>
+Has a chance to apply a wither effect when attacking an entity. Can be found in bastion stables, nether fortresses and dungeons. Can be found through archaeology in cold ocean ruins.
+</ul>
+
 ## Feet
 
 ![](https://github.com/ochotonida/artifacts/assets/37985539/ca1dd853-bc8e-4401-8863-ea3c4f5ade32)
@@ -220,15 +236,19 @@ Increases the player's movement speed by 40%, and increases the players step hei
 
 ### Steadfast Spikes
 <ul>
-Increases the player's knockback resistance to 100%. Can be found in pillager outposts, shipwrecks, bastion treasure chests and village armorers. Very rarely worn by naturally spawned strays. Can be found through archaeology in trail ruins.
+Increases the player's knockback resistance to 100%, and makes ice less slippery. Can be found in pillager outposts, shipwrecks, bastion treasure chests and village armorers. Very rarely worn by naturally spawned strays. Can be found through archaeology in trail ruins.
 </ul>
 
 ### Snowshoes
 <ul>
-Allows the player to walk on powdered snow, and makes ice less slippery. Can be found in snowy and taiga villages, igloos and ancient cities. Very rarely worn by naturally spawned strays. Can be found through archaeology in trail ruins.
+Allows the player to walk on powdered snow, and increases the player's movement speed on snow. Can be found in snowy and taiga villages, igloos and ancient cities. Very rarely worn by naturally spawned strays. Can be found through archaeology in trail ruins.
 </ul>
 
 ### Rooted Boots
 <ul>
 Slowly restores the player's hunger bar when walking on grass. Can be found in jungle temples, pillager outposts, strongholds and ancient cities. Can be found through archaeology in trail ruins.
 </ul>
+
+### Strider Shoes
+<ul>
+Allows the player to stand on lava while sneaking, and grants immunity to hot floor damage. Can be found in nether fortresses, ruined portals and dungeons. Very rarely worn by naturally spawned piglin brutes. Can be found through archaeology in warm ocean ruins.
