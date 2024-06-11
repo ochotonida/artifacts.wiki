@@ -1,4 +1,4 @@
-Below is a list of all items available in the latest version of Artifacts and where they can be found, ordered by slot. In addition to the listed locations, all items can drop from mimics as well. All items can be made cosmetic-only using config options in Minecraft 1.20.6+, or game rules in Minecraft 1.19.3-1.20.4. The effects of most items can be tweaked in other ways as well. (See also: [[Game Rules]]).
+Below is a list of all items available in the latest version of Artifacts. The list also states where each item can be found. In addition to the listed locations, all items can drop from mimics as well. All items can be made cosmetic-only using config options in Minecraft 1.20.6+, or game rules in Minecraft 1.19.3-1.20.4. The effects of most items can be tweaked in other ways as well. (See also: [[Game Rules]]).
 
 To place artifacts on armor stands, like shown in the pictures, Curious Armor Stands can be used (Forge/NeoForge only): ([Modrinth](https://modrinth.com/mod/curious-armor-stands) | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/curious-armor-stands))
 
