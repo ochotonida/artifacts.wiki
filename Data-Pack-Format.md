@@ -5,12 +5,15 @@ This page lists the data pack object types/serializers that are added by Artifac
 - `artifacts:mineable/digging_claws`: Blocks that the digging claws can harvest, if they have the correct tool tier. Contains `#mineable/pickaxe`, `#mineable/axe`, `#mineable/shovel` and `#mineable/hoe` by default
 - `artifacts:campsite_chests`: Chests that can generate inside campsite when the `useModdedChests` config option is turned on. Includes the vanilla chest and wooden chests from Quark
 - `artifacts:rooted_boots_grass`: Blocks that restore hunger with the Rooted Boots. Contains `#animals_spawneable_on` by default.
+- `artifacts:snow_layers`: Blocks that that affect the `artifacts:generic.movement_speed_on_snow` attribute
 #### Items
 - `artifacts:artifacts`: Contains all artifacts. Used in the Amateur Archaeologist advancement
 #### Entity Types
 - `artifacts:creepers`: Entities that avoid players wearing the Kitty Slippers. Includes creepers from creeper overhaul by default
 #### Mob Effects
 - `artifacts:antidote_vessel_cancellable`: The mob effects that can are affected by the Antidote Vessel
+#### Damage Types
+- `artifacts:is_hot_floor`: Damage types that are nullified by the Strider Shoes
 
 ## Features
 
