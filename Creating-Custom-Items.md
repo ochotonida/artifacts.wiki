@@ -28,6 +28,12 @@ Applies a mob effect to the entity after it eats an item, the duration of which 
 - `level` (Default: 1): The level of the mob effect
 - `duration`: The duration the mob effect lasts in seconds, per food point consumed
 
+### `artifacts:attacks_absorb_damage`
+Causes melee attacks to absorb a portion of the damage dealt.
+- `absorption_ratio`: The proportion of damage dealt that is absorbed
+- `absorption_chance`: The chance that damage is absorbed when attacking an entity
+- `max_damage_absorbed`: The maximum amount of damage that can be absorbed in a single hit
+
 ### `artifacts:attacks_inflict_mob_effect`
 Applies a mob effect to entities attacked by the entity with this ability. Only affects melee attacks.
 - `mob_effect`: A mob effect id
